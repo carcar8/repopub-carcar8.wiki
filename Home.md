@@ -42,12 +42,12 @@ Catalogo de fuentes en pdf
 ### CARPETA DE CATALOGO DE FUENTES
 https://drive.google.com/drive/folders/1RvpMOXJCT6AqwchJDlxwvkSdULUI5Hz_?usp=sharing
 
-FUENTES ESPECIALES O DE FANTASÍA
+### FUENTES ESPECIALES O DE FANTASÍA
 
 Duc De Berry LT Std Roman, GOTIC fina, Ellington MT Std Light Italic, Adorn Duo Regular, Adorn Frames Regular, Adorn Ornaments Regular, Adorn Trio Regular
 
 ***
-tipo scripts o similalres...
+### tipo scripts o similalres...
 
 Astrology, Balzano Std Regular, Banshee Std Regular, Bickham Script, Briem Script, Brush Script, Caflisch Script, Cascade Script, Dorchester Script, Freestyle Script, Kuenstler Script, Linoscript, Looking Flowers Script, Medici Script, Mercurius Sc
 ript, Monoline Script, Nuptial Script, Palace Script, Ruling Script, Script MT Std, Snell Roundhand Script, Voluta Script Pro.
