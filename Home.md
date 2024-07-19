@@ -89,6 +89,13 @@ https://drive.google.com/file/d/1c9GM70E8UMlCDTCmZmwBinkyfALlquub/view?usp=drive
 https://www.downloadyoutubesubtitles.com/es/?u=https%3A%2F%2Fyoutu.be%2F9ZJ-K-zk_Go%3Fsi%3DIOQBcB1g0TkeGdrr
 ***
 
+## SCRIPTS PARA INDESIGN
+
+### VER PAG: KAHREL
+https://creativepro.com/files/kahrel/indesignscripts.html
+
+### GIT HUB SOBRE SCRIPTS
+https://github.com/topics/indesign-scripts
 
 
 
