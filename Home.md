@@ -11,4 +11,16 @@
 https://retosdeprogramacion.com/roadmap
 
 
+## LOGICA DE PROGRAMACION
+GIT HUB APUNTES Flowgorithm
+https://github.com/IamLAM/Flowgorithm
+
+*****
+## ### FORMATOS DE ARCHIVOS POR EXTENSIONES
+https://www.file-extension.info/es/format/eps
+
+
+
+
+
 
