@@ -30,6 +30,12 @@ https://docs.google.com/document/d/e/2PACX-1vRRPxxZylRTy59_X41iMepT46U0gbhqHEi42
 
 ******
 
+## AMPLIADOR DE FOTOS POR IA
+
+https://upscayl.org/download?ref=https://ia-actual.com/
+
+****
+
 
 
 
