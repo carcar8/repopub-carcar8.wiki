@@ -1,9 +1,13 @@
 Atajos de tecladow11
 
 W+A  Config rapido
+
 W+N  Notificaciones
+
 W+W  Widgets
+
 W+Z  Ventanas ajustes
+
 W+I  Inicio / Config
 W+L  Bloquear pantalla / Sección
 W+M Minimizar todas las ventanas
