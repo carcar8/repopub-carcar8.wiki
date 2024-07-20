@@ -22,7 +22,7 @@ Los scripts normales en InDesign se instalan colocándolos en la carpeta del Pan
 
 Los scripts de inicio se ejecutan automáticamente al inicio si se colocan en una carpeta llamada "scripts de inicio" dentro de su carpeta Scripts. La carpeta de scripts de inicio debe residir dentro de la carpeta "Scripts", no en la carpeta "Panel de scripts".
 
-Encuentre sus carpetas de scripts
+### Encuentre sus carpetas de scripts
 La forma más sencilla de revelar la ubicación de su carpeta Scripts (tanto la de la aplicación como la del usuario) es hacer clic con el botón derecho (o presionar Control y hacer clic en Mac) en la lista "Aplicación" y "Usuario" dentro del panel Scripts desde InDesign. La ubicación exacta del panel Scripts varía de una versión a otra, pero se encuentra en Ventana > Automatización o Ventana > Utilidades.
 
 Script del instalador de scripts
@@ -31,7 +31,7 @@ El script Script Installer puede ayudar con el proceso de instalación. Instala 
 
 -----
 
-Hexa muestras/swachets
+### Hexa muestras/swachets
 
 El jueves, David Blatner me envió un correo electrónico preguntándome qué tan difícil sería crear un script que creara muestras en InDesign a partir de valores hexadecimales.
 
@@ -585,7 +585,7 @@ Gracias por este maravilloso guión. Le pasaré esto a mis amigos diseñadores. 
 
 ----------
 
-Jump to page in book... ir a pagina en libro
+### Jump to page in book... ir a pagina en libro
 
 
 InDesign tiene un atajo realmente bueno para saltar a una página específica en un documento: Control/Comando J. Antes de CS3 activaba el área de entrada del número de página en la parte inferior de la ventana del documento, pero mucha gente lo pasaba por alto, por lo que Adobe cambió. a un cuadro de diálogo que aparece.
@@ -668,7 +668,7 @@ d.destroy();
 
 -------
 
-Historial de volver atrás (ctrl z)
+### Historial de volver atrás (ctrl z)
 
 InDesign ofrece un increíble soporte para deshacer. ¡La cantidad de deshacer disponibles en InDesign es prácticamente ilimitada! Sin embargo, puede resultar muy tedioso deshacerlo varias veces. También es propenso a errores porque puedes deshacer muchas cosas por error si lo haces muchas veces en rápida sucesión.
 
@@ -676,7 +676,7 @@ Si bien existen otros productos que ofrecen múltiples deshacer de diferentes ma
 
 -------
 
-Estructura de estilos  (Show base on)
+### Estructura de estilos  (Show base on)
 
 Si alguna vez recibió un documento complejo de una fuente desconocida, sabrá lo difícil que puede ser descifrar la lógica (o la falta de ella) utilizada para configurar el documento. Cuando se configura correctamente, la estructura de dependencias basadas en estilos es una herramienta tremendamente poderosa para controlar los atributos del texto, pero tratar de descubrir cómo se interrelacionan los estilos puede ser muy difícil.
 
@@ -684,7 +684,7 @@ No hay forma de ver qué estilos se basan en qué otros estilos, aparte de abrir
 
 ----
 
-Variables de texto
+### Variables de texto
 
 Las variables de texto se introdujeron en InDesign CS3. Ofrecen enormes funciones que ahorran tiempo y garantizan la calidad, lo que garantiza que el texto variable siempre tenga el contenido correcto.
 
@@ -694,7 +694,7 @@ Creamos el script "Insertar variable" para facilitar el proceso de inserción de
 
 ----
 
-Exportar pdf separados de un libro y otras opciones
+### Exportar pdf separados de un libro y otras opciones
 
 Exportar documentos de libros a archivos PDF individuales
 En el panel Libro de InDesign, si selecciona Exportar libro a PDF en el menú lateral del panel, InDesign crea un único archivo PDF, ya sea de los documentos seleccionados en el panel o de todos los documentos cuando no hay ningún documento seleccionado. No importa lo que seleccione, el resultado siempre será un único archivo PDF.
@@ -703,7 +703,8 @@ El script descrito en esta página permite la exportación a PDF de los capítul
 
 ----------
 
-Exporte libros y documentos a PDF y recuerde la configuración
+### Exporte libros y documentos a PDF y recuerde la configuración
+
 Cuando exporta un documento o libro de InDesign a PDF, no recuerda en qué carpeta se guardó, qué nombre se usó para la exportación, qué ajuste preestablecido se usó y que se exportó como un PDF impreso. El resultado es que los archivos PDF a menudo terminan en carpetas donde no deberían estar, con un nombre que realmente deseaba cambiar y, a veces, con un ajuste preestablecido que no deseaba. Si recuerda este comportamiento molesto (o, más bien, la falta de comportamiento), a menudo tendrá que seleccionar todas esas cosas cada vez que exporte el documento o libro.
 
 Por ejemplo, supongamos que exporta el documento uno.indd a la carpeta revistas y luego exporta dos.indd a folletos . Ahora regresa a one.indd , realiza algunos cambios y lo exporta nuevamente; pero la exportación de PDF de InDesign ahora selecciona la carpeta del folleto, no la carpeta de revistas, que usó anteriormente para este documento, por lo que debe seleccionar la carpeta de revista nuevamente. Lo mismo ocurre con el ajuste preestablecido que usaste.
@@ -732,7 +733,7 @@ Historial de versiones
 27 de noviembre de 2010: publicado.
 
 ---------------
-Show font data
+### Show font data
 
 Mostrar las fuentes de un documento con tipo y estado
 Desde CC 2014, el cuadro de diálogo Buscar fuente de InDesign ya no muestra el tipo y el estado de las fuentes de un documento. El guión soluciona eso. Ejecute el script con un documento abierto y mostrará el estado y el tipo de fuentes como se muestra en la captura de pantalla.
@@ -750,7 +751,7 @@ Mostrar detalles de fuente
 Para guardar el contenido del cuadro de diálogo en un archivo, haga clic en Guardar ; el archivo se almacena en su escritorio con el nombre ShowFonts.txt y se abrirá y mostrará inmediatamente.
 --------------
 
-Guardar versiones
+### Guardar versiones
 
 Guardar versiones
 Autor: Martín Fische r. Traducción del alemán al inglés por Kasyan . La fuente está aquí .
@@ -787,7 +788,7 @@ Véase también Guardar con respaldo de Gregor Fellenz (grefel)
 
 ----------
 
-Procesador por lotes
+### Procesador por lotes
 (Ver Tambien archivo doc con las ilustraciones)
 El guión fue escrito y probado en InDesign 2021 en Windows 10 y Mac.
 Haga clic aquí para descargar la última versión 4.8 que además de JavaScript , también admite AppleScript y Visual Basic Script .
@@ -937,8 +938,7 @@ Y finalmente la nota más importante : ¿por qué AppleScript ya no funciona cua
 
 ---------------
 
-Referencias  cruzadas rápidas
-(Quic reference)
+### Referencias  cruzadas rápidas (Quic reference)
 
 
 Referencia rápida es un script creado para simplificar el proceso de creación de referencias cruzadas. Gracias a David Blatner por sus útiles sugerencias cuando estábamos creando este guión. Puede leer más sobre la Referencia rápida sobre InDesign Secrets aquí.
@@ -951,13 +951,13 @@ Incluimos dos archivos diferentes para descargar: un archivo zip del script y un
 
 ----------
 
-script numerador
+### script numerador
 Ver detalles en este enlace:
 https://www.scriptopedia.org/js-indesign/168-numbering-script.html
 
 ----------
 
-Ajustar precios
+### Ajustar precios
 ver: https://creativepro.com/files/kahrel/indesign/price_adjuster.html
 
 ---------
