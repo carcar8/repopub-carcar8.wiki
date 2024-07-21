@@ -23,7 +23,7 @@ WizFile realiza un seguimiento de cada archivo en una base de datos de memoria i
 
 ----
 
-## 7zip
+## 7zip Compresor de archivos
 https://www.7-zip.org/
 
 7-Zip es un compresor de archivos con una alta tasa.
