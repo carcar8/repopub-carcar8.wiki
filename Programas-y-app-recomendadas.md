@@ -4,6 +4,28 @@
 ## Wizfile
 https://antibody-software.com/wizfile/download
 
-***
+## Buscador de archivos ultra-rápido
+
+Resultados de búsqueda en tiempo real
+Los resultados de la búsqueda de archivos se muestran instantáneamente a medida que escribe. WizFile ofrece una vista en tiempo real de todos los archivos de sus discos duros: cualquier cambio en los resultados de la búsqueda de archivos se actualizará en tiempo real a medida que se produzcan.
+
+Ahorrar tiempo
+WizFile devuelve resultados de búsqueda en una fracción de segundo. La búsqueda de archivos en Windows puede tardar minutos o incluso horas en localizar los archivos.
+
+Actualizaciones periódicas
+WizFile se encuentra en desarrollo activo y se agregan nuevas funciones con regularidad. Si tiene alguna sugerencia sobre nuevas funciones, comuníquese con nosotros .
+
+¡Súper rápido!
+Al escanear unidades con formato NTFS, WizFile lee la tabla maestra de archivos (MFT) del disco duro directamente desde el disco. Esta es la forma más rápida de cargar información de archivos desde un disco duro y permite que WizFile esté listo para usarse muy rápidamente después de iniciarse.
+
+Se requieren recursos mínimos del sistema
+WizFile realiza un seguimiento de cada archivo en una base de datos de memoria interna de alta eficiencia. Requiere un uso mínimo de CPU y RAM y tiene un impacto insignificante en el rendimiento de su PC.
+
+¡GRATIS!
+WizFile es gratuito para uso personal. Sin embargo, puedes ayudar a respaldar un mayor desarrollo y usarlo comercialmente comprando un "Código de patrocinador" (paga lo que quieras) . Las grandes organizaciones deberían comprar una licencia Enterprise para uso ilimitado.
+----
+
+
+
 
 
