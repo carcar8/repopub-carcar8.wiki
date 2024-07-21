@@ -37,6 +37,11 @@ VLC es un reproductor multimedia libre y de código abierto multiplataforma y un
 https://www.videolan.org/vlc/index.es.html
 
 ***
+## Sigil  Editor HTML para libros Epub
+
+https://sigil-ebook.com/sigil/
+
+***
 
 
 
