@@ -1,4 +1,6 @@
-Atajos de tecladow11
+## Atajos de tecladow11
+
+F2 Cambiar Nombre
 
 W+A  Config rapido
 
