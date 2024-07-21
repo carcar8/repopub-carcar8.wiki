@@ -28,8 +28,13 @@ WizFile es gratuito para uso personal. Sin embargo, puedes ayudar a respaldar un
 ## 7zip
 https://www.7-zip.org/
 
-****
+7-Zip es un archivador de archivos con una alta tasa de compresión.
 
+7-Zip es un software libre de código abierto . La mayor parte del código se encuentra bajo la licencia GNU LGPL . Algunas partes del código se encuentran bajo la licencia BSD de 3 cláusulas. También existe una restricción de licencia unRAR para algunas partes del código. Lea la información sobre la licencia de 7-Zip .
+
+Puede utilizar 7-Zip en cualquier computadora, incluso en una organización comercial. No necesita registrarse ni pagar por 7-Zip.
+
+***
 
 
 
