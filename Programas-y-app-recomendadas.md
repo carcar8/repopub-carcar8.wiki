@@ -33,6 +33,13 @@ https://www.7-zip.org/
 Puede utilizar 7-Zip en cualquier computadora, incluso en una organización comercial. No necesita registrarse ni pagar por 7-Zip.
 
 ***
+## VLC media player
+VLC es un reproductor multimedia libre y de código abierto multiplataforma y un «framework» que reproduce la mayoría de archivos multimedia, así como DVD, Audio CD, VCD y diversos protocolos de transmisión.
+
+https://www.videolan.org/vlc/index.es.html
+
+***
+
 
 
 
