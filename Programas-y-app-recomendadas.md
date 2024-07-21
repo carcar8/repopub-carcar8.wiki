@@ -1,10 +1,8 @@
 # PROGRAMAS Y APP RECOMENDAS
 ***
 
-## Wizfile
+## Wizfile Buscador de archivos ultra rápido
 https://antibody-software.com/wizfile/download
-
-## Buscador de archivos ultra rápido
 
 Resultados de búsqueda en tiempo real
 Los resultados de la búsqueda de archivos se muestran instantáneamente a medida que escribe. WizFile ofrece una vista en tiempo real de todos los archivos de sus discos duros: cualquier cambio en los resultados de la búsqueda de archivos se actualizará en tiempo real a medida que se produzcan.
