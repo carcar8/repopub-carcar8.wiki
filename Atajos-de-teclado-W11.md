@@ -16,6 +16,10 @@ W+M Minimizar todas las ventanas
 
 W+R  Ejecutar
 
+F2  Cambiar Nombre
+
+
+
 W+Shift+S  foto de pantalla
 
 W+(+) Lupa / W+Esc lo cierra
