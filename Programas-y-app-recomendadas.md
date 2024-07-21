@@ -21,8 +21,6 @@ Al escanear unidades con formato NTFS, WizFile lee la tabla maestra de archivos 
 Se requieren recursos mínimos del sistema
 WizFile realiza un seguimiento de cada archivo en una base de datos de memoria interna de alta eficiencia. Requiere un uso mínimo de CPU y RAM y tiene un impacto insignificante en el rendimiento de su PC.
 
-¡GRATIS!
-WizFile es gratuito para uso personal. Sin embargo, puedes ayudar a respaldar un mayor desarrollo y usarlo comercialmente comprando un "Código de patrocinador" (paga lo que quieras) . Las grandes organizaciones deberían comprar una licencia Enterprise para uso ilimitado.
 ----
 
 ## 7zip
