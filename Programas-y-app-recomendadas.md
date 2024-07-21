@@ -25,6 +25,11 @@ WizFile realiza un seguimiento de cada archivo en una base de datos de memoria i
 WizFile es gratuito para uso personal. Sin embargo, puedes ayudar a respaldar un mayor desarrollo y usarlo comercialmente comprando un "Código de patrocinador" (paga lo que quieras) . Las grandes organizaciones deberían comprar una licencia Enterprise para uso ilimitado.
 ----
 
+## 7zip
+https://www.7-zip.org/
+
+****
+
 
 
 
