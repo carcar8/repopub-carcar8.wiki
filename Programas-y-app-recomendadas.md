@@ -47,6 +47,14 @@ https://sigil-ebook.com/sigil/
 
 https://obsproject.com/es/download
 
+### Videos tutoriales OBS
+
+Roxana Falasca
+https://youtu.be/FR-RHhK4oNw?si=p8HIeZDmuFA1_smY&t=54
+
+Luces, Camara, Aprendo
+https://youtu.be/K3aM_8ZuiIo?si=A5pjLqP5HhAcnhL5
+
 ***
 
 
