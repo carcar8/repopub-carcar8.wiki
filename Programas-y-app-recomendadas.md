@@ -102,5 +102,15 @@ https://www.cobiansoft.com/cobianbackup.html
 Tutorial Cobian Backup   https://youtu.be/-Hhu_JVlvck?si=EqQ3DcyeAvr1xkhx
 
 ***
+## AVIDEMUX  editor y conversor sencillo de video
+
+https://avidemux.sourceforge.net/
+
+Tutorial básico de Avidemux
+
+https://youtu.be/hwYrqD8kgrk?si=QCIqjgDDrZiFC0Es
+
+***
+
 
 
