@@ -41,6 +41,16 @@ https://www.videolan.org/vlc/index.es.html
 
 https://sigil-ebook.com/sigil/
 
+Video curso de Sigil
+
+1  https://youtu.be/z9-MvNjToAg?si=0L64VFDi-DMDiZLc
+
+2  https://youtu.be/od-RU49sheQ?si=e5h55V90YKa3douA
+
+3  https://youtu.be/5RtAcrrZ15I?si=AQOAR84t2YiW9c0h
+
+4  https://youtu.be/U9gD93KFgY8?si=s_pwVv5tcdukcYbd
+
 ***
 
 ## OBS STUDIO  Videomontaje y manager multimedia
