@@ -61,6 +61,9 @@ https://youtu.be/K3aM_8ZuiIo?si=A5pjLqP5HhAcnhL5
 Descarga: 
 https://www.audacityteam.org/download/
 
+Curso completo en español
+https://www.youtube.com/playlist?list=PLjfr0J0JREDJ7NNk5ZSfTBaJ7UlrC59uK
+
 ***
 
 
