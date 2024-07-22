@@ -79,6 +79,12 @@ https://www.youtube.com/playlist?list=PLjfr0J0JREDJ7NNk5ZSfTBaJ7UlrC59uK
 
 ***
 
+## UPSCAYL  AMPLIADOR DE IMAGENES BASADO EN IA
+
+https://upscayl.org/download?ref=https://ia-actual.com/
+
+***
+
 
 
 
