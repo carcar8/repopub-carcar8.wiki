@@ -99,6 +99,8 @@ https://www.cobiansoft.com/cobianbackup.html
 
 **Cobian Backup** es un programa de copia de seguridad de archivos que se puede utilizar para realizar copias de seguridad automáticas de sus directorios y archivos. Cobian Backup se puede ejecutar como un servicio o como una aplicación normal. Puede realizar copias de seguridad en otra ubicación del mismo equipo, en la red e incluso en un servidor FTP. El programa admite la compresión y el cifrado.
 
+Tutorial Cobian Backup   https://youtu.be/-Hhu_JVlvck?si=EqQ3DcyeAvr1xkhx
+
 ***
 
 
