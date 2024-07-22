@@ -65,6 +65,9 @@ https://youtu.be/FR-RHhK4oNw?si=p8HIeZDmuFA1_smY&t=54
 Luces, Camara, Aprendo
 https://youtu.be/K3aM_8ZuiIo?si=A5pjLqP5HhAcnhL5
 
+Guia completa de OBS
+https://youtu.be/tj6f9jtbugw?si=4z0V9yfwUt9m-upv
+
 ***
 ## AUDACITY Editor de audio
 
