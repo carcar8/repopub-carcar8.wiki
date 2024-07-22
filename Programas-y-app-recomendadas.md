@@ -93,7 +93,11 @@ Visual Studio Code   desde cero
 https://youtu.be/TbzrOz8HbFM?si=upo22GL3H4kIUn7m
 
 ***
+## Cobian Backup  copias de seguridad
 
+https://www.cobiansoft.com/cobianbackup.html
+
+****
 
 
 
