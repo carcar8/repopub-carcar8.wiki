@@ -85,7 +85,7 @@ https://upscayl.org/download?ref=https://ia-actual.com/
 
 ***
 
-## Visual Studio Code
+## Visual Studio Code   editor de codigo
 
 https://code.visualstudio.com/download
 
