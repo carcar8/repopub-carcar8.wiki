@@ -85,6 +85,15 @@ https://upscayl.org/download?ref=https://ia-actual.com/
 
 ***
 
+## Visual Studio Code
+
+https://code.visualstudio.com/download
+
+Visual Studio Code   desde cero
+https://youtu.be/TbzrOz8HbFM?si=upo22GL3H4kIUn7m
+
+***
+
 
 
 
